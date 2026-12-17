@@ -7,7 +7,7 @@ tags: ["digital nomad", "analytics", "umami", "remote work", "data"]
 draft: false
 image:
   url: /images/2026-12-03-digital-nomad-boom-my-own-analytics-hero.jpg
-  alt: "An analytics dashboard on a laptop next to a terminal window showing pageviews split into human and machine"
+  alt: "A laptop screen full of charts and statistics — the analytics dashboard behind a blog's pageview numbers"
 ---
 
 On Thursday 3 December 2026, a few minutes before 10:00 CET, I ran a script on the Oracle VPS that hosts nexusremotehub.com. It logged into the Umami instance on localhost:5300, pulled every raw event recorded in the previous 90 days and split them into two piles: requests that carried a referrer, a Polish IP or a phone or Mac user agent, and requests that carried none of those. The dashboard figure was 1,344 pageviews. 765 of them behaved like machines.

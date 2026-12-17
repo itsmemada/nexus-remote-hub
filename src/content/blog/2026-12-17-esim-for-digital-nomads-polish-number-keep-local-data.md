@@ -7,7 +7,7 @@ tags: ["esim", "digital nomad", "poland", "remote work", "publishing"]
 draft: false
 image:
   url: /images/esim-for-digital-nomads-polish-number-keep-local-data-hero.jpg
-  alt: "An iPhone with two active lines — a Polish physical SIM and a local data eSIM"
+  alt: "A hand holding a smartphone with a blank screen — the phone where a Polish SIM and a local data eSIM both live"
 ---
 
 On 14 December 2026 an email arrived from Brenda, an affiliate representative at Holafly: a paid mention on this blog, 10% affiliate commission, a 30-day cookie, a 5% discount for my readers, and one line about active affiliates earning around €3,000 a month. I read it twice, then ran a grep for "esim|holafly" against my own rss.xml. Zero hits in article titles. That single number is the whole problem: a company wanted a dedicated piece on a blog that has never published a dedicated piece about eSIMs.

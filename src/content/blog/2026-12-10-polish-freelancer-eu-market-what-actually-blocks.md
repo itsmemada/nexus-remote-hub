@@ -7,6 +7,7 @@ tags: ["freelancing", "remote work", "client work", "poland"]
 draft: false
 image:
   url: /images/polish-freelancer-eu-market-hero.jpg
+  alt: "A home-office desk with a laptop, a notebook and a cup of coffee"
 ---
 
 On the evening of 9 December 2026 I got a message from a client in the US. He had sent a link to his own site — a shop for collectible cards — to a business contact, and the preview that came up showed no images. He attached a screenshot. My side told a different story: the server returned HTTP 200, the page had a complete set of Open Graph tags, and the card image it referenced was 1200×630 pixels and 49 049 bytes, fetched correctly by the crawler. The server said everything worked. The client saw a broken link. We were both right, and that was the problem.
